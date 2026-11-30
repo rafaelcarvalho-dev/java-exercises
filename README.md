@@ -10,6 +10,7 @@ Built with plain Java, focusing on programming logic, problem solving, and clean
 
 - Seven exercise lists, one folder per list (`list-01` to `list-07`)
 - Each folder contains the `.java` files with the solutions for that list
+- Extra folders with in-class exercises and past exams
 - Commit history that shows my progress list by list
 
 ## Project structure
@@ -22,7 +23,9 @@ java-exercises/
 ├── list-04/
 ├── list-05/
 ├── list-06/
-└── list-07/
+├── list-07/
+├── class-exercises/   # exercises solved during class
+└── exams/             # past exams, one folder per exam
 ```
 
 ## Requirements
