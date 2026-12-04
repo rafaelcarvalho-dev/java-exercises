@@ -6,24 +6,24 @@ public class L6Ex019 {
 		Scanner scanner = new Scanner(System.in);
 			
 		int contaMercadoria = 0;
-		int valores = 0;
+		double valores = 0;
+		String condicao;
 		
 		do {
 			System.out.print("valor do produto: ");
-			int produto = scanner.nextInt();
+			double produto = scanner.nextDouble();
 			
 			scanner.nextLine();
 		
 			System.out.print("MAIS MERCADORIAS (S/N)? ");
-			String condicao = scanner.nextLine();
+			condicao = scanner.nextLine();
 			
 			contaMercadoria++;
 			
 			valores += produto;
 			
-		} while (!condicao.equals("nao"));
+		} while (condicao.equalsIgnoreCase("S"));
 		
-		System.out.print("numero total de mercadorias no estoque: " + (contaMercadoria * valores) + ". media de valor das mercadorias: " + (valores / contaMercadoria));
+		System.out.printf("valor total em estoque: R$ %.2f. media de valor das mercadorias: R$ %.2f", valores, valores / contaMercadoria);
 	}
 }
-
