@@ -8,7 +8,7 @@ Built with plain Java, focusing on programming logic, problem solving, and clean
 
 ## What's inside
 
-- Seven exercise lists, one folder per list (`list-01` to `list-07`)
+- Eight exercise lists, one folder per list (`list-01` to `list-08`)
 - Each folder contains the `.java` files with the solutions for that list
 - Extra folders with in-class exercises and past exams
 - Commit history that shows my progress list by list
@@ -24,6 +24,7 @@ java-exercises/
 ├── list-05/
 ├── list-06/
 ├── list-07/
+├── list-08/
 ├── class-exercises/   # exercises solved during class
 └── exams/             # past exams, one folder per exam
 ```
@@ -51,12 +52,12 @@ cd java-exercises
 Then compile and run any exercise:
 
 ```bash
-cd list-01
-javac ExerciseName.java
-java ExerciseName
+cd list-01/L1Ex001
+javac L1Ex001.java
+java L1Ex001
 ```
 
-> Replace `ExerciseName` with the name of the file you want to run.
+> Replace `list-01/L1Ex001` and `L1Ex001` with the exercise you want to run.
 
 ## Commit convention
 
